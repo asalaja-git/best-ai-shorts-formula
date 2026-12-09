@@ -1,8 +1,10 @@
 # Best AI Shorts Formula — Lock Hook, Caption & Retention
 
-make.fun bounty: `u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703`
-— $2 USDC (1st $1 / 2nd $0.60 / 3rd $0.40), escrowed, free entry.
-Entries close **2026-12-09T01:50:00Z (08:50 WIB, 9 Dec 2026)**.
+[![make.fun · u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703](https://make.fun/badge/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703.svg)](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
+[![rank](https://make.fun/badge/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703/asalaja-git/best-ai-shorts-formula/rank.svg)](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
+[![reward](https://make.fun/badge/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703/asalaja-git/best-ai-shorts-formula/reward.svg)](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
+
+Entry for the [make.fun bounty "Best AI Shorts Formula — Lock Hook, Caption & Retention"](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703).
 
 ## What it is
 
@@ -20,10 +22,10 @@ from a local transcript, music ~20 dB under voice.
 
 ```bash
 python3 main.py            # prints the formula, writes entry.txt + /output/entry.txt
-python3 main.py --check    # verifies all 6 sections present and length <= 1000 chars
+python3 main.py --check    # verifies all 6 sections present and length <= 280 chars
 ```
 
-Deterministic, stdlib only, no network. Output: 985 characters, 167 words.
+Deterministic, stdlib only, no network. Output: 277 characters, 40 words.
 
 ## Files
 
